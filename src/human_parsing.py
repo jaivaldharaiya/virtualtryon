@@ -126,7 +126,7 @@ def visualize_segmentation(image, mask, class_names,  alpha=0.5):
 # --- Example Usage (for testing) ---
 if __name__ == '__main__':
     # Assuming you have a human image in your data/raw/human directory
-    human_image_path = os.path.join(DATA_DIR, RAW_DATA_DIR, HUMAN_DIR, "human_001.png") # Replace with your image
+    human_image_path = os.path.join(DATA_DIR, RAW_DATA_DIR, HUMAN_DIR, "00001_00.jpg") # Replace with your image
 
     # Ensure the image exists
     if not os.path.exists(human_image_path):

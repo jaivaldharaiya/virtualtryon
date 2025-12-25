@@ -258,9 +258,9 @@ if __name__ == '__main__':
         train_mask_dir=train_mask_dir,
         val_image_dir=val_image_dir,
         val_mask_dir=val_mask_dir,
-        num_epochs=5,  # Adjust as needed
+        num_epochs=20,  # Adjust as needed
         learning_rate=0.001,
-        batch_size=2, # Adjust to fit GPU
+        batch_size=5, # Adjust to fit GPU
     )
 
     # -----------------------------------
