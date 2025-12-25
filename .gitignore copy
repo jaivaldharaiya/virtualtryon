@@ -1,0 +1,8 @@
+VirtualTryOn/venv/VirtualTryOn/checkpoints/cloth_segmentation_model.pth
+VIRTUALTRYON.zip
+*.pth
+*.zip
+__pycache__/
+*.pyc
+.DS_Store
+outputs/
